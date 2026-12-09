@@ -2,9 +2,14 @@
 ## ФИО: Луцык Андрей Сергеевич
 ## Группа: ФИТ-251
 
+## Требования
+### JDK 25
+### Maven 3.9+
+### JavaFX 25 (подключается Maven автоматически)
+
 ## Сборка
 ### mvn clean test
 ### mvn clean package
 
 ## Запуск
-## mvn javafx:run
+### mvn javafx:run
