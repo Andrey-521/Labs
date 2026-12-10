@@ -1,9 +1,0 @@
-exceptions\FigureFormatException.class
-geometry2d\Rectangle.class
-geometry2d\Figure.class
-app\Main.class
-controllers\CalculatorController.class
-geometry2d\Circle.class
-exceptions\InvalidFigureParameterException.class
-controllers\MainController.class
-controllers\GeometryController.class
