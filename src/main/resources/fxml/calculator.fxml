@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<BorderPane xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="controllers.CalculatorController" styleClass="root-panel">
+    <padding><Insets top="16" right="16" bottom="16" left="16"/></padding>
+    <top>
+        <TextField fx:id="display" editable="true" focusTraversable="true"
+                   alignment="CENTER_RIGHT" prefHeight="76" styleClass="calculator-display"/>
+    </top>
+    <center>
+        <GridPane fx:id="keypad" hgap="8" vgap="8" styleClass="keypad">
+            <columnConstraints>
+                <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+                <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+                <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+                <ColumnConstraints percentWidth="25" hgrow="ALWAYS"/>
+            </columnConstraints>
+            <padding><Insets top="14" right="0" bottom="0" left="0"/></padding>
+            <Button text="C" onAction="#onButton" GridPane.rowIndex="0" GridPane.columnIndex="0" styleClass="function-button"/>
+            <Button text="⌫" onAction="#onButton" GridPane.rowIndex="0" GridPane.columnIndex="1" styleClass="function-button"/>
+            <Button text="±" onAction="#onButton" GridPane.rowIndex="0" GridPane.columnIndex="2" styleClass="function-button"/>
+            <Button text="÷" onAction="#onButton" GridPane.rowIndex="0" GridPane.columnIndex="3" styleClass="operator-button"/>
+            <Button text="7" onAction="#onButton" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+            <Button text="8" onAction="#onButton" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+            <Button text="9" onAction="#onButton" GridPane.rowIndex="1" GridPane.columnIndex="2"/>
+            <Button text="×" onAction="#onButton" GridPane.rowIndex="1" GridPane.columnIndex="3" styleClass="operator-button"/>
+            <Button text="4" onAction="#onButton" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+            <Button text="5" onAction="#onButton" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+            <Button text="6" onAction="#onButton" GridPane.rowIndex="2" GridPane.columnIndex="2"/>
+            <Button text="−" onAction="#onButton" GridPane.rowIndex="2" GridPane.columnIndex="3" styleClass="operator-button"/>
+            <Button text="1" onAction="#onButton" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+            <Button text="2" onAction="#onButton" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+            <Button text="3" onAction="#onButton" GridPane.rowIndex="3" GridPane.columnIndex="2"/>
+            <Button text="+" onAction="#onButton" GridPane.rowIndex="3" GridPane.columnIndex="3" styleClass="operator-button"/>
+            <Button text="0" onAction="#onButton" GridPane.rowIndex="4" GridPane.columnIndex="0" GridPane.columnSpan="2"/>
+            <Button text="." onAction="#onButton" GridPane.rowIndex="4" GridPane.columnIndex="2"/>
+            <Button text="=" onAction="#onButton" GridPane.rowIndex="4" GridPane.columnIndex="3" styleClass="equals-button"/>
+            <rowConstraints/>
+            <GridPane.margin><Insets bottom="0"/></GridPane.margin>
+        </GridPane>
+    </center>
+</BorderPane>
